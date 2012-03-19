@@ -1,4 +1,3 @@
-
 ## When
 
 Friday 16 March 2012  
@@ -19,5 +18,8 @@ by [John Pagonis](http://twitter.com/#!/JohnPagonis)
 ### Where
 
 [coLab Workspace](http://colabworkspace.com/)
-28 Petraki Str, 10563 Athens - Greece
+
+28 Petraki Str, 
+
+10563 Athens - Greece
 
