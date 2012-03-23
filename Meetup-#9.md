@@ -10,7 +10,7 @@ Saturday 31 March 2012
 
 by [John Pagonis](http://twitter.com/#!/JohnPAgonis)
 
-**"Hands on with Ruby"**
+**"Hands-on with Ruby"**
 
 *13:30 - 15:00*
 
