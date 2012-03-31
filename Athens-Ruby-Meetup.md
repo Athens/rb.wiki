@@ -4,3 +4,4 @@ Find more info:
 
 * [[Meetups]]
 * [Contribution workflow](https://github.com/thessaloniki/rb/wiki/Workflow)
+* Twitter: [@greekrubymeetup] (http://twitter.com/greekrubymeetup) 
