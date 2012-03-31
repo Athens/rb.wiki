@@ -4,11 +4,11 @@ Saturday 31 March 2012
 12:00 - 15:00
 
 ## What
-**"Introduction to Ruby"**
+**"Introduction to Ruby"** [presentation](http://www.pagonis.org/Presentations/RubyARM9.pdf)
 
 *12:00 - 13:30*
 
-by [John Pagonis](http://twitter.com/#!/JohnPAgonis)
+by [John Pagonis](http://twitter.com/#!/JohnPagonis)
 
 **"Hands-on with Ruby"**
 
