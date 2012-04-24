@@ -5,15 +5,16 @@ Mondaqy 24 October 2011
 
 ## What
 **"Sinatra, Testing in Sinatra and Redis"**
-[Slides](http://www.google.com/url?sa=D&q=http://www.slideshare.net/teoulas/athens-ruby-meetup-8&usg=AFQjCNFHiSaPvDeDxauReb14zJNCRaa9CA) [Code](http://www.google.com/url?sa=D&q=https://github.com/teoulas/athens-ruby-meetup-8&usg=AFQjCNEyWI8oX1eqynwC7ALi2wLLhkCfSQ)
+[Slides](http://www.slideshare.net/vvatikiotis/sinatra-and-jsonquery-web-service)
 
 *19:00 - 20:00*
-by [Θ. Ορφανίδης](http://twitter.com/#!/teoulas)
+by [Vassilis Vatikiotis](http://twitter.com/#!/o_trixlidios)
 
-**"Discussion about Test Driven Development"**
+**"Fraudpointer - Google Apps integration"**
+[Slides](http://www.slideshare.net/fraudpointer/fraudpointer-google-apps-integration)
 
 *20:00 - 20:45*
-by [John Pagonis](http://twitter.com/#!/JohnPagonis)
+by [Nikos Dimitrakopoulos - need_name_of_2nd_presenter]
 
 ### Where
 
