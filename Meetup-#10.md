@@ -11,7 +11,7 @@ Friday 4 May 2012
 
 by [Panos Xinos](http://twitter.com/#!/tehn00b)
 
-**"What is Chef and how we use it in travelplanet24"** 
+**"What is Chef and how we use it at tripsta"** 
 
 *20:00 - 20:45*
 
