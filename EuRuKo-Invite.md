@@ -2,7 +2,7 @@
 
 [EuRuKo 2012](http://www.euruko2012.org/) the 2012 European Ruby Conference has allocated 3 of the most [impossible to find tickets](http://www.euruko2012.org/blog/2012/04/12/did-someone-say-more-tickets/) to the Athens and [Thessaloniki](https://github.com/Thessaloniki/rb/wiki) Ruby Meetup groups!
 
-The event is between 1st and 2nd of June in Amsterdam!
+The event is between the 1st and 2nd of June in Amsterdam!
 
 So if you want to participate in this year's [amazing](http://www.euruko2012.org/speakers.html) EuRuKo event you'll need to:
 
