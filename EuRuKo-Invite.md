@@ -10,6 +10,6 @@ So if you want to participate in this year's [amazing](http://www.euruko2012.org
  2. Get lucky in our draw.
  3. Be prepared to pay for the tickets.
  4. Be prepared to make travel and accommodation arrangements.
- 5. If YOU win the ticket, YOU have to go. The tickets are not transferable!
+ 5. If you win the ticket, you have to go. The tickets are not transferable!
 
 What you need to do to enter the draw, is to tweet about EuRoKo allocating tickets to our meetup groups and why you want to get them :-) ....and don't forget to include [@greekrubymeetup](https://twitter.com/greekrubymeetup) in that tweet. Now, if you don't use Twitter, just post on our Google [group](http://groups.google.com/group/ruby-hellug) under the 'EuRoKo 2012 tickets' thread.
