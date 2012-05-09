@@ -1,0 +1,13 @@
+# EuRoKo 2012 Tickets
+
+The [EuRoKo 2012](http://www.euruko2012.org/) the 2012 European Ruby Conference has allocated 3 of the most [impossible to find tickets](http://www.euruko2012.org/blog/2012/04/12/did-someone-say-more-tickets/) to the Athens and [Thessaloniki](https://github.com/Thessaloniki/rb/wiki) Ruby Meetup groups!
+
+So if you want to participate in this year's [amazing](http://www.euruko2012.org/speakers.html) EuRoKo event you'll need to:
+ 1. Tell us so on by Friday 11th of May 12pm EET
+ 2. Get lucky in our draw 
+ 3. Be prepared to pay for the tickets
+ 4. Be prepared to make travel and accommodation arrangements
+
+The event is between 1st and 2nd of June in Amsterdam!
+
+So you'll need to tweet about EuRoKo allocating tickets to our meetup groups and why you want to get them :-) ....and don't forget to include [@greekrubymeetup](https://twitter.com/greekrubymeetup) in that tweet. Now, if you don't use Twitter, that is fine just post on our Google [group](http://groups.google.com/group/ruby-hellug) under the 'EuRoKo 2012 tickets' thread.
