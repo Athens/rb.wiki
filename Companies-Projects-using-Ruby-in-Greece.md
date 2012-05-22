@@ -1,0 +1,38 @@
+## Fraudpointer S.A. 
+Prevention of On-line Fraud
+* Project: Fraudpointer [http://www.fraudpointer.com](http://www.fraudpointer.com), 
+
+## Arachni
+F/OSS Web Application Security Scanner Framework
+
+* Homepage        http://arachni.segfault.gr
+* Blog            http://trainofthought.segfault.gr/category/projects/arachni/
+* Github page     http://github.com/zapotek/arachni
+
+## Generation Y
+* Homepage: http://www.generation-y.gr
+* Projects: Διάφορα
+
+## Velti SA
+* Project: Vodafone Greece CMS Streaming Server. ftp/sftp metadata and video transfer implemented in jruby.
+
+## VisionMobile
+* Homepage / project: http://atlas.visionmobile.com/
+
+## eProductions
+* Homepage: http://www.eproductions.gr/
+
+## GreekSolution
+* Homepage: http://greeksolution.gr/
+
+## Daily Secret
+* Homepage: http://www.dailysecret.com/ σε Rails 3.2.x! (Migration από Python Django) 
+
+## E-Travel A.E.
+Online travel agency. 
+* Homepages: http://www.pamediakopes.gr/ http://www.trip.ru/ http://www.airtickets24.com/ http://www.fantasticgreece.com/
+
+## Other sites
+* http://argiro.gr/
+* http://www.statussexiest.gr/
+
