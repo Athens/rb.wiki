@@ -31,8 +31,12 @@ F/OSS Web Application Security Scanner Framework
 ## E-Travel A.E.
 Online travel agency. 
 * Homepages: http://www.pamediakopes.gr/ http://www.trip.ru/ http://www.airtickets24.com/ http://www.fantasticgreece.com/
+* Code: https://github.com/e-travel
+
+## Skroutz
+* Ηomepage: http://www.skroutz.gr/
+* Code: http://team.skroutz.gr/code.html 
 
 ## Other sites
 * http://argiro.gr/
 * http://www.statussexiest.gr/
-
