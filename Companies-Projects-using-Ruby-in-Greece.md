@@ -32,6 +32,7 @@ F/OSS Web Application Security Scanner Framework
 Online travel agency. 
 * Homepages: http://www.pamediakopes.gr/ http://www.trip.ru/ http://www.airtickets24.com/ http://www.fantasticgreece.com/
 * Code: https://github.com/e-travel
+* www.travelplanet24.com
 
 ## Skroutz
 * Ηomepage: http://www.skroutz.gr/
