@@ -19,6 +19,10 @@ F/OSS Web Application Security Scanner Framework
 ## VisionMobile
 * Homepage / project: http://atlas.visionmobile.com/
 
+## Travelplanet24 A.E.
+* http://www.travelplanet24.com
+* Github: https://github.com/organizations/tripsta
+
 ## eProductions
 * Homepage: http://www.eproductions.gr/
 
@@ -32,7 +36,6 @@ F/OSS Web Application Security Scanner Framework
 Online travel agency. 
 * Homepages: http://www.pamediakopes.gr/ http://www.trip.ru/ http://www.airtickets24.com/ http://www.fantasticgreece.com/
 * Code: https://github.com/e-travel
-* www.travelplanet24.com
 
 ## Skroutz
 * Ηomepage: http://www.skroutz.gr/
