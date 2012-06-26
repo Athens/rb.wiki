@@ -5,7 +5,7 @@ Friday 22 June 2012
 
 ## What
 
-**"What happened at Railsberry and EuRuKo 2012"** [presentation](https://github.com/Athens/rb/blob/master/presos/Theodoros_Orfanidis_ARM11.pdf)
+**"What happened at Railsberry and EuRuKo 2012"** [Railsberry 2012 presentation](https://github.com/Athens/rb/blob/master/presos/George_Tsiftsis_ARM11.pdf) and [EuRuKo 2012 presentation](https://github.com/Athens/rb/blob/master/presos/Theodoros_Orfanidis_ARM11.pdf) 
 
 A debrief of the recent events, how the [Thessaloniki](https://github.com/thessaloniki/rb/wiki) and Athens teams got the Athens nomination for EuRuKo 2013 and other crazy stories about some of the most important European developers' events.
 
