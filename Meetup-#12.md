@@ -25,7 +25,7 @@ a discussion coordinated by [Vassilis Vatikiotis](https://twitter.com/#!/o_trixl
 
 We'll have few drinks as we break away for summer!
 
-*20:00 - late
+*20:00 - late*
 
 ### Where
 
