@@ -11,9 +11,9 @@ Ruby Developer! Focus on building your application, not on deployments nor serve
 
 *19:00 - 19:40*
 
-by by [Giedrius Rimkus](http://twitter.com/#!/giedriusr)
+by [Giedrius Rimkus](http://twitter.com/#!/giedriusr)
 
-**"EuRuKo Athens 2013  news and discussion"** 
+**"EuRuKo Athens 2013 news and discussion"** 
 
 We will update on the EuRuKo 2013 progress
 
