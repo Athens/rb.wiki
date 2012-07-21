@@ -5,7 +5,7 @@ Friday 20 July 2012
 
 ## What
 
-**"Painless Ruby deployment on Shelly Cloud"** 
+**"Painless Ruby deployment on Shelly Cloud"** [presentation](https://github.com/Athens/rb/blob/master/presos/Giedrius_Rimkus_ARM12.pdf)
 
 Ruby Developer! Focus on building your application, not on deployments nor server infrastructure!
 
