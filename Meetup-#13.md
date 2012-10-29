@@ -17,7 +17,7 @@ by Stella Vareli
 
 an update from the EuRuKo organising committee
 
-**"Asynchronous SMS messaging with Ruby"**
+**"Asynchronous SMS messaging with Ruby"** [presentation](https://github.com/vtypal/docs/raw/master/presentations/asynchronous_sms_messaging_with_ruby.pdf)
 
 *20:00 - 20:40*
 
