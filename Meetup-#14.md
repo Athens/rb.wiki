@@ -14,9 +14,15 @@ Friday 30 November 2012
 
 by [Nikos Dimitrakopoulos](https://twitter.com/nikosd)
 
+**"Dr. Kowalski OR How I learned to stop waiting and love the tests"**
+
+*20:15 - 21:00*
+
+by [Kostas Karachalios](https://twitter.com/vrinek)
+
 **"Alcoholic beverages session"**
 
-*20:30 - late*
+*21:00 - late*
 
 ### Where
 
