@@ -1,6 +1,6 @@
 ## When
 
-Friday 21 November 2012  
+Friday 28 November 2012  
 19:00 - 21:00
 
 ## What
