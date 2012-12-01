@@ -14,7 +14,7 @@ Friday 30 November 2012
 
 by [Nikos Dimitrakopoulos](https://twitter.com/nikosd)
 
-**"Dr. Kowalski OR How I learned to stop waiting and love the tests"**
+**"Dr. Kowalski OR How I learned to stop waiting and love the tests"** [presentation](https://speakerdeck.com/vrinek/distributed-testing-on-rails) [code](https://github.com/vrinek/kowalski)
 
 *20:15 - 21:00*
 
