@@ -41,6 +41,9 @@ Online travel agency.
 * Ηomepage: http://www.skroutz.gr/
 * Code: http://team.skroutz.gr/code.html 
 
+## Persado
+* Homepage: http://persado.com
+
 ## Other sites
 * http://argiro.gr/
 * http://www.statussexiest.gr/
