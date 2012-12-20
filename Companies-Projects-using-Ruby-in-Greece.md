@@ -44,6 +44,9 @@ Online travel agency.
 ## Persado
 * Homepage: http://persado.com
 
+## Lefkada-Rentals.com
+* Homepage: http://Lefkada-Rentals.com
+
 ## Other sites
 * http://argiro.gr/
 * http://www.statussexiest.gr/
