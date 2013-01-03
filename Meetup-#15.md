@@ -8,7 +8,7 @@ Friday 28 December 2012
 
 *19:30 - 19:45*
 
-**"A bootstrap Rails application"** 
+**"A bootstrap Rails application"** [slides](http://www.slideshare.net/istoselidas/bootstrap-railsapp) [video](https://vimeo.com/56460944) [code](https://github.com/johndel/Rails-Simple-CMS)
 
 *19:45 - 20:30*
 
