@@ -12,7 +12,7 @@ Friday 18 January 2013
 
 *19:45 - 20:30*
 
-by [Evvagelos Avgerinos](https://twitter.com/eavgerinos)
+by [Angel Avgerinos](https://twitter.com/eavgerinos)
 
 **"Alcoholic beverages session"**
 
