@@ -1,6 +1,6 @@
 ## When ##
 
-Friday 25 January 2013 
+Friday 1st of February 2013 
 19:30 - 21:00
 
 ## What ##
