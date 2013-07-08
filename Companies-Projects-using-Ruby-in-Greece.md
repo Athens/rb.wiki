@@ -47,6 +47,10 @@ Online travel agency.
 ## Lefkada-Rentals.com
 * Homepage: http://Lefkada-Rentals.com
 
+## Incrediblue
+Boat/yacht rental marketplace.
+* Homepage: http://www.incrediblue.com/
+
 ## Other sites
 * http://argiro.gr/
 * http://www.statussexiest.gr/
