@@ -1,3 +1,6 @@
+* [[Meetup #18]]
+* [[Meetup #17]]
+* [[Meetup #16]]
 * [[Meetup #15]]
 * [[Meetup #14]]
 * [[Meetup #13]]
