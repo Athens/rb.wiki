@@ -14,7 +14,7 @@ by [Eleni Hourouzidou](http://www.linkedin.com/in/webspirit)
 
 *15:00 - xx:xx*
 
-with the absolute Rails newbie [John Pagonis](https://twitter.com/JohnPagonis) and many others who do know Rails well! 
+with the absolute Rails newbie [John Pagonis](https://twitter.com/JohnPagonis) and others who do know Rails well! 
 
 
 ### Where ###
