@@ -8,9 +8,9 @@ Saturday 4th of January 2014
 
 *14:00 - 14:40*
 
-by [Eleni Hourouzidou](https://twitter.com/helenhour)
+by [Eleni Hourouzidou](http://www.linkedin.com/in/webspirit)
 
-**"Laptop hacking session for Rails newbies"**
+**"(bring your laptop) Hacking session for Rails newbies"**
 
 *15:00 - xx:xx*
 
