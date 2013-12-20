@@ -1,0 +1,26 @@
+## When ##
+
+Saturday 4th of January 2014 
+14:00 - 16:00
+
+## What ##
+**"Introduction to Ruby on Rails"** 
+
+*14:00 - 14:40*
+
+by [Eleni Hourouzidou](https://twitter.com/helenhour)
+
+**"Laptop hacking session for Rails newbies"**
+
+*15:00 - xx:xx*
+
+with the absolute Rails newbie [John Pagonis](https://twitter.com/JohnPagonis)
+
+
+### Where ###
+
+[coLab Workspace](http://colabworkspace.com/)
+
+28 Petraki Str, 
+
+10563 Athens - Greece
