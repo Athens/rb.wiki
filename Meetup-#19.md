@@ -4,7 +4,7 @@ Saturday 4th of January 2014
 14:00 - 16:00
 
 ## What ##
-**"Introduction to Ruby on Rails"** 
+**"Introduction to Ruby on Rails"** [presentation slides](http://www.slideshare.net/EleniHourouzidou/ruby-hellug)
 
 *14:00 - 14:40*
 
