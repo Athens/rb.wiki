@@ -39,7 +39,7 @@ Online travel agency.
 
 ## Skroutz
 * Ηomepage: http://www.skroutz.gr/
-* Code: http://team.skroutz.gr/code.html 
+* Code: https://github.com/skroutz
 
 ## Persado
 * Homepage: http://persado.com
