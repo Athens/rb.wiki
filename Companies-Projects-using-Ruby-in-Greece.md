@@ -1,3 +1,7 @@
+## CareAcross
+CareAcross is a community of cancer patients and caregivers, offering the best way to fight cancer beyond their hospital, from diagnosis to long-term care.
+* Homepage: https://www.careacross.com
+
 ## Fraudpointer S.A. 
 Prevention of On-line Fraud
 * Project: Fraudpointer [http://www.fraudpointer.com](http://www.fraudpointer.com), 
