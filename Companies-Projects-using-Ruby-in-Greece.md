@@ -62,6 +62,10 @@ Boat/yacht rental marketplace.
 User Reviews and Recommendations of Restaurants in Athens
 * Homepage: http://www.ask4food.gr
 
+## TruckBird
+Marketplace connecting goods shippers with transporters. (Middleman, Rails 3.2.x)
+* Homepage: http://www.truckbird.com/ 
+
 ## Other sites
 * http://argiro.gr/
 * http://www.statussexiest.gr/
