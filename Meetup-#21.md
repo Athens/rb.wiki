@@ -10,7 +10,7 @@ has taught us"**
 
 *19:15 - 19:50*
 
-by [e-Travel team](https://github.com/e-travel)
+by [Tasos Latsas](https://github.com/tlatsas) et al from [e-Travel team](https://github.com/e-travel)
 
 **"Open discussion about the group's present and future"**
 
