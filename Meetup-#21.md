@@ -1,6 +1,6 @@
 ## When ##
 
-Friday, 24th of April 24, 2015
+Friday, 24th of April, 2015
 19:00 - 21:00
 
 ## What ##
