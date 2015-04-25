@@ -6,11 +6,15 @@ Friday, 24th of April, 2015
 ## What ##
 **"Building a globalized, customer facing e-commerce product powered by 
 micro-services" or if you prefer "What 10 years of trying to go global 
-has taught us"** 
+has taught us"**
+
+[Presentation slides](https://speakerdeck.com/tlatsas/building-a-globalized-customer-facing-e-commerce-product-powered-by-micro-services)
+
+
 
 *19:15 - 19:50*
 
-by [Tasos Latsas](https://github.com/tlatsas) et al from [e-Travel team](https://github.com/e-travel)
+by [Tasos Latsas](https://github.com/tlatsas), [Nikos Dimitrakopoulos](https://github.com/nikosd) et al from [e-Travel team](https://github.com/e-travel)
 
 **"Open discussion about the group's present and future"**
 
