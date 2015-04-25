@@ -39,7 +39,7 @@ Homepage: workable.com
 ## Daily Secret
 * Homepage: http://www.dailysecret.com/ σε Rails 3.2.x! (Migration από Python Django) 
 
-## E-Travel A.E.
+## e-Travel S.A.
 Online travel agency. 
 * Homepages: http://www.pamediakopes.gr/ http://www.trip.ru/ http://www.airtickets24.com/ http://www.fantasticgreece.com/
 * Code: https://github.com/e-travel
